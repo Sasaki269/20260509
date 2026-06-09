@@ -1,0 +1,74 @@
+h1 {
+    color: crimson;
+     font-size:  50px;
+}
+.h2-tare{
+    color: black;
+    font-size: 20px;
+}
+.p-tare {
+    color: red;
+    font-size: 60px;
+}
+.p-sio {
+    color: red;
+    font-size: 60px;
+}
+.h2-sio {
+    color: blue;
+    font-size: 20px;
+}
+img {
+    width: 300px;
+}
+.threeimage {
+    display: flex;
+    text-align: center; 
+    width: fit-content;
+    margin: 0 auto;
+}
+
+p {
+    font-size: 15px;
+}
+h2 {
+    text-align: center;
+}
+.container{
+    background-color: beige;
+    border: solid 1px #000;
+    padding-top: 50px;
+}
+header {
+    background-color: bisque;
+}
+
+nav {
+    text-align: right;
+    list-style: none;
+    display: flex;
+}
+
+.mainimage {
+    width: 1500x;
+    background: orange;
+}
+.oishi {
+    width: 100%;
+    height: auto;
+}
+
+.threeimage {
+        display: flex;
+        
+}
+.contact {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.footer {
+    margin-top: 50px;
+    
+    background-color: bisque;
+}
