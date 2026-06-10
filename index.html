@@ -6,22 +6,32 @@
     <link rel="stylesheet" href="./style.css">
     <title>Document</title>
 </head>
-<header>
-    <h1>おなかすいた！！！</h1>
-    <nav>
-        <li>メニュー1</li>
-        <li>メニュー2</li>
-        <li>メニュー3</li>
-        <li>メニュー4</li>
-    </nav>
-</header>
 <body>
-    <main>
-        <div class="mainimage">
-            <img class = "oishi" src ="./image/メイン画像.jpg" alt="メイン画像">
+    <div id="top"></div>
+    <header>
+        <div class="header-left">
+            <h1>ハンバーガーとは、完全栄養食である。</h1>
         </div>
 
-        <h2>ハンバーガー</h2>
+        <div class="header-right">
+            <nav>
+                <ul>
+                    <li>メニュー1</li>
+                    <li>メニュー2</li>
+                    <li>メニュー3</li>
+                    <li>メニュー4</li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+
+    <main>
+        <div class="mainimage">
+            <img class = "oishi" src ="./image/メイン画像用.png" alt="メイン画像用">
+        </div>
+
         <div class="threeimage">
             <div>
                 <img src="./image/クリーミーマヨアボカドワッパー.png" alt="クリーミーマヨアボカドワッパー">
@@ -40,22 +50,39 @@
             </div>
         </div>
 
-        <h2>その他</h2>
         <div class="siximage">
-            <img src="./image/かわたれ.jpg" alt="かわたれ">
-            <img src="./image/エンガワ.jpeg" alt="エンガワ">
-            <img src="./image/ビエネッタ.jpg" alt="ピエネッタ">
-            <img src="./image/ルタオのパフェ.webp" alt="ルタオのパフェ">
-            <img src="./image/ローソンのパリパリチキン.png" alt="ローソンのパリパリチキン">
-            <img src="./image/旨辛いかげそ.jpg" alt="旨辛いかげそ">
+            <img src="./image/スパイシーサルサアボカドワッパー.png" alt="スパイシーサルサアボカドワッパー">
+            <img src="./image/スモークハウスザ・ワンパウンダー.png" alt="スモークハウスザ・ワンパウンダー">
+            <img src="./image/ダブルワッパーチーズ.png" alt="ダブルワッパーチーズ">
+            <img src="./image/テリヤキワッパー.png" alt="テリヤキワッパー">
+            <img src="./image/フィッシュバーガー.png" alt="フィッシュバーガー">
+            <img src="./image/ワッパーチーズ.png" alt="ワッパーチーズ">
         </div>
 
         <div class="contact">
-            お問い合わせフォーム
+            <h2>お問い合わせフォーム</h2>
+
+            <form>
+                <label>お名前</label>
+                <input type="text" placeholder="お名前を入力してください">
+
+                <label>メールアドレス</label>
+                <input type="email" placeholder="メールアドレスを入力してください">
+
+                <label>お問い合わせ内容</label>
+                <textarea placeholder="お問い合わせ内容を入力してください"></textarea>
+
+                <button type="button" class="send-btn">送信</button>
+            </form>
         </div>
-    </main>
+
+        </main>
+    <a href="#top" class="pagetop">ページトップへ</a>
+
+    <footer class="footer">
+        <p>© 2026 おなかすいた委員会</p>
+    </footer>
+
 </body>
-<footer>
-    コピーライトとか
-</footer>
+
 </html>

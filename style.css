@@ -1,3 +1,5 @@
+/* 
+講習内で使ったやつ
 h1 {
     color: crimson;
      font-size:  50px;
@@ -71,4 +73,154 @@ nav {
     margin-top: 50px;
     
     background-color: bisque;
+} */
+
+
+
+/* 講習課題用 */
+/* ヘッダー */
+header {
+    background: #333;        /* 濃いグレーの背景 */
+    color: #fff;             /* 文字は白 */
+    display: flex;              /* 横並びにする */
+    justify-content: space-between; /* 左右に分ける */
+    align-items: center;        /* 縦位置を揃える */
+    padding: 10px 20px;
 }
+
+/* メニュー */
+nav ul {
+    display: flex;
+    gap: 20px;                  /* メニュー同士の間隔 */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    text-align: center;
+}
+
+/* メイン画像 */
+.mainimage img {
+    width: 100%;      /* 横幅いっぱいに広げる */
+    height: auto;     /* 縦横比を保つ */
+    display: block;   /* 画像下の余白を消す（超重要） */
+}
+
+/* 画像1~3 */
+.threeimage {
+    display: flex;          /* 横並びにする */
+    justify-content: space-between; /* 均等に配置 */
+    gap: 20px;              /* 画像同士の間隔（お好みで） */
+    margin: 20px 0;
+}
+
+.threeimage div {
+    width: 30%;             /* 3つで100%になるように調整 */
+    text-align: center;     /* 商品名と価格を中央寄せ */
+}
+
+.threeimage img {
+    width: 100%;            /* 枠いっぱいに広げる */
+    height: auto;           /* 縦横比を保つ */
+    display: block;
+}
+
+/* 画像1~6 */
+.siximage {
+    display: flex;              /* 横並びにする */
+    justify-content: space-between; /* 均等に配置 */
+    flex-wrap: nowrap;          /* 折り返さない（PC版） */
+    gap: 10px;                  /* 画像同士の間隔 */
+    margin: 20px 0;
+}
+
+.siximage img {
+    width: calc(100% / 6 - 10px); /* 6枚で均等幅にする */
+    height: auto;
+    display: block;
+}
+
+/* お問合せフォーム */
+.contact {
+    width: 100%;          /* 横幅いっぱいに広げる */
+    max-width: 900px;     /* でも広がりすぎないように上限を設定 */
+    margin: 40px auto;    /* 中央寄せ */
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #fafafa;
+}
+
+.contact h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column; /* 縦に並べる */
+    gap: 15px;              /* 各項目の間隔 */
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.contact textarea {
+    height: 120px;
+    resize: vertical;       /* 高さだけ調整可能 */
+}
+
+.send-btn {
+    padding: 12px;
+    background: #ffcc00;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.send-btn:hover {
+    background: #ffdd33;
+}
+
+/* ジャンプリンク */
+.pagetop {
+    display: block;        /* ブロック要素にする */
+    text-align: right;     /* 中身を右寄せ */
+    margin: 30px 0;
+    padding: 10px 20px;
+    background: #eee;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #333;
+}
+.pagetop {
+    margin-left: auto;     /* 左側の余白を自動にして右へ寄せる */
+    width: fit-content;    /* 中身のサイズだけにする */
+}
+
+/* フッター */
+.footer {
+    background: #333;        /* 濃いグレーの背景 */
+    color: #fff;             /* 文字は白 */
+    text-align: center;      /* 中央寄せ */
+    padding: 20px 0;         /* 上下に余白 */
+    margin-top: 40px;        /* 上との間隔 */
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+
